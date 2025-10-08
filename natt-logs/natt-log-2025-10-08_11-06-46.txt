@@ -1,0 +1,7 @@
+[11:06:46][NATTCore][INFO] Entering to the server host mode ...
+[11:06:46][MessageBuffer][INFO] Message buffer created for module with name: telnet-server-echo
+[11:06:46][TelnetServer][INFO] (telnet-server-echo) Server socket is listening on port 9999
+[11:08:10][MessageBuffer][INFO] Message added to buffer [ Mod: telnet-server-echo | Tag: client-1 ] Content: 'halo'
+[11:08:10][TelnetServer][INFO] (telnet-server-echo) Message send: halo
+[11:08:25][TelnetServer][INFO] (telnet-server-echo) Client disconnected
+[11:08:25][TelnetServer][INFO] (telnet-server-echo) Client disconnected

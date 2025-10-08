@@ -1,0 +1,116 @@
+[11:21:58][PluginLoader][INFO] No plugins found.
+[11:21:58][ProcessManager][WARNING] Failed to terminate process PID 17728
+[11:21:58][NATTCore][INFO] NATT CORE initialization done
+Version: 1.7.0 
+Configuration path: https://gitlab.com/ap5vs/test-config/telnet-client-config/-/raw/main/test-config-2.yaml?ref_type=heads
+Configuration loading mode: FROM URL
+[11:21:58][NATTCore][INFO] Working directory path: C:\Users\grajc\Documents\GitHub\Telnet-Client
+[11:21:58][NATTCore][INFO] Start loading of the configuration file ...
+[11:21:59][NetworkIO][INFO] Yaml data has been loaded from network location (https://gitlab.com/ap5vs/test-config/telnet-client-config/-/raw/main/test-config-2.yaml?ref_type=heads)
+[11:21:59][NATTCore][INFO] Configuration loading done
+[11:21:59][NATTCore][INFO] Start building test structure according to the configuration ...
+[11:21:59][NATTCore][INFO] Test structure ...
+[11:21:59][NATTCore][INFO] Test structure building done
+[11:21:59][NATTCore][INFO] Start test executing ...
+[11:21:59][TestReportGenerator][INFO] Extenet reports generated. Final report will be saved to file: test_report.html
+[11:21:59][NATTCore][INFO] Starts execution on the root keyword  ...
+[11:21:59][MessageBuffer][INFO] Message buffer created for module with name: tel-server-1
+[11:21:59][TelnetServer][INFO] (tel-server-1) Server socket is listening on port 9999
+[11:21:59][MessageBuffer][INFO] Message buffer created for module with name: default
+[11:21:59][ExternalProgramRunner][INFO] (default) Run external app with command: java -jar app/build/libs/app.jar localhost 9999
+[11:21:59][ProcessManager][INFO] New PID (3620) added to file
+[11:21:59][WaitKw][INFO] Waiting: 200 ms
+[11:21:59][TestSuiteKw][INFO] Test case 'Test odeslání zprávy 1' starts executing now
+[11:21:59][ExternalProgramRunner][INFO] (default) Sending message on standard stream. Message content: This is test message 1
+[11:21:59][WaitKw][INFO] Waiting: 500 ms
+[11:21:59][MessageBuffer][INFO] Message added to buffer [ Mod: tel-server-1 | Tag: client-1 ] Content: 'This is test message 1'
+[11:22:00][ExternalProgramRunner][INFO] (default) Sending message on standard stream. Message content: Next test message
+[11:22:00][WaitKw][INFO] Waiting: 1200 ms
+[11:22:00][MessageBuffer][INFO] Message added to buffer [ Mod: tel-server-1 | Tag: client-1 ] Content: 'Next test message'
+[11:22:01][NATTContext][INFO] Data has been stored in to the variable 'var-1'. Data value: This is test message 1
+[11:22:01][NATTContext][INFO] Data has been stored in to the variable 'var-2'. Data value: Next test message
+[11:22:01][TestSuiteKw][INFO] Test suite 'Testování odesílání zpráv' - Test case 'Test odeslání zprávy 1' passed
+[11:22:01][MessageBuffer][INFO] Message buffer cleared
+[11:22:02][TestSuiteKw][INFO] Test case 'Test odeslání zprávy 2' starts executing now
+[11:22:02][ExternalProgramRunner][INFO] (default) Sending message on standard stream. Message content: This is test message 1
+[11:22:02][ExternalProgramRunner][INFO] (default) Sending message on standard stream. Message content: This is test message 2
+[11:22:02][MessageBuffer][INFO] Message added to buffer [ Mod: tel-server-1 | Tag: client-1 ] Content: 'This is test message 1'
+[11:22:02][ExternalProgramRunner][INFO] (default) Sending message on standard stream. Message content: This is test message 3
+[11:22:02][MessageBuffer][INFO] Message added to buffer [ Mod: tel-server-1 | Tag: client-1 ] Content: 'This is test message 2'
+[11:22:02][ExternalProgramRunner][INFO] (default) Sending message on standard stream. Message content: This is test message 4
+[11:22:02][MessageBuffer][INFO] Message added to buffer [ Mod: tel-server-1 | Tag: client-1 ] Content: 'This is test message 3'
+[11:22:02][ExternalProgramRunner][INFO] (default) Sending message on standard stream. Message content: This is test message 5
+[11:22:02][MessageBuffer][INFO] Message added to buffer [ Mod: tel-server-1 | Tag: client-1 ] Content: 'This is test message 4'
+[11:22:02][WaitKw][INFO] Waiting: 1200 ms
+[11:22:02][MessageBuffer][INFO] Message added to buffer [ Mod: tel-server-1 | Tag: client-1 ] Content: 'This is test message 5'
+[11:22:03][NATTContext][INFO] Data has been stored in to the variable 'var-1'. Data value: This is test message 3
+[11:22:03][NATTContext][INFO] Data has been stored in to the variable 'var-2'. Data value: 5
+[11:22:03][TestSuiteKw][INFO] Test suite 'Testování odesílání zpráv' - Test case 'Test odeslání zprávy 2' passed
+[11:22:03][MessageBuffer][INFO] Message buffer cleared
+[11:22:03][TestSuiteKw][INFO] Test case 'Test odeslání zprávy 3' starts executing now
+[11:22:03][ExternalProgramRunner][INFO] (default) Sending message on standard stream. Message content: This is test message 1
+[11:22:03][ExternalProgramRunner][INFO] (default) Sending message on standard stream. Message content: This is test message 3
+[11:22:03][MessageBuffer][INFO] Message added to buffer [ Mod: tel-server-1 | Tag: client-1 ] Content: 'This is test message 1'
+[11:22:03][ExternalProgramRunner][INFO] (default) Sending message on standard stream. Message content: This is test message 5
+[11:22:03][MessageBuffer][INFO] Message added to buffer [ Mod: tel-server-1 | Tag: client-1 ] Content: 'This is test message 3'
+[11:22:03][WaitKw][INFO] Waiting: 1200 ms
+[11:22:03][MessageBuffer][INFO] Message added to buffer [ Mod: tel-server-1 | Tag: client-1 ] Content: 'This is test message 5'
+[11:22:05][NATTContext][INFO] Data has been stored in to the variable 'var-1'. Data value: 
+[11:22:05][TestSuiteKw][INFO] Test suite 'Testování odesílání zpráv' - Test case 'Test odeslání zprávy 3' passed
+[11:22:05][MessageBuffer][INFO] Message buffer cleared
+[11:22:05][MessageBuffer][INFO] Message buffer cleared
+[11:22:05][ExternalProgramRunner][INFO] (default) Termiting external application
+[11:22:05][TelnetServer][INFO] (tel-server-1) Client disconnected
+[11:22:05][TelnetServer][INFO] (tel-server-1) Client disconnected
+[11:22:05][ProcessManager][INFO] PID (3620) removed from file
+[11:22:05][ExternalProgramRunner][INFO] (default) Run external app with command: java -jar app/build/libs/app.jar localhost 9999
+[11:22:05][ProcessManager][INFO] PID (3620) removed from file
+[11:22:05][ProcessManager][INFO] New PID (1728) added to file
+[11:22:05][ExternalProgramRunner][WARNING] (default) External application ends with error: 1
+[11:22:05][WaitKw][INFO] Waiting: 200 ms
+[11:22:06][TestSuiteKw][INFO] Test case 'Test přijímání zpráv 1' starts executing now
+[11:22:06][TelnetServer][INFO] (tel-server-1) Message send: This is message from server
+[11:22:06][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'This is message from server'
+[11:22:06][WaitKw][INFO] Waiting: 1200 ms
+[11:22:07][NATTContext][INFO] Data has been stored in to the variable 'var-1'. Data value: This is message from server
+[11:22:07][TestSuiteKw][INFO] Test suite 'Testování přijímání zpráv' - Test case 'Test přijímání zpráv 1' passed
+[11:22:07][MessageBuffer][INFO] Message buffer cleared
+[11:22:08][TestSuiteKw][INFO] Test case 'Test přijímání zpráv 2' starts executing now
+[11:22:08][TelnetServer][INFO] (tel-server-1) Message send: This is message from server 1
+[11:22:08][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'This is message from server 1'
+[11:22:08][WaitKw][INFO] Waiting: 400 ms
+[11:22:08][TelnetServer][INFO] (tel-server-1) Message send: Next message
+[11:22:08][MessageBuffer][INFO] Message added to buffer [ Mod: default | Tag:  ] Content: 'Next message'
+[11:22:08][WaitKw][INFO] Waiting: 900 ms
+[11:22:09][NATTContext][INFO] Data has been stored in to the variable 'var-1'. Data value: This is message from server 1
+[11:22:09][NATTContext][INFO] Data has been stored in to the variable 'var-2'. Data value: Next message
+[11:22:09][TestSuiteKw][INFO] Test suite 'Testování přijímání zpráv' - Test case 'Test přijímání zpráv 2' passed
+[11:22:09][MessageBuffer][INFO] Message buffer cleared
+[11:22:10][MessageBuffer][INFO] Message buffer cleared
+[11:22:10][ExternalProgramRunner][INFO] (default) Termiting external application
+[11:22:10][ProcessManager][INFO] PID (1728) removed from file
+[11:22:10][TelnetServer][INFO] (tel-server-1) Client disconnected
+[11:22:10][ExternalProgramRunner][INFO] (default) Run external app with command: java -jar app/build/libs/app.jar localhost 9999
+[11:22:10][TelnetServer][INFO] (tel-server-1) Client disconnected
+[11:22:10][ProcessManager][INFO] PID (1728) removed from file
+[11:22:10][ProcessManager][INFO] New PID (30428) added to file
+[11:22:10][WaitKw][INFO] Waiting: 200 ms
+[11:22:10][ExternalProgramRunner][WARNING] (default) External application ends with error: 1
+[11:22:10][TestSuiteKw][INFO] Test case 'Test ukončení' starts executing now
+[11:22:10][ExternalProgramRunner][INFO] (default) Sending message on standard stream. Message content: /QUIT
+[11:22:10][WaitKw][INFO] Waiting: 1000 ms
+[11:22:10][TelnetServer][INFO] (tel-server-1) Client disconnected
+[11:22:10][ProcessManager][INFO] PID (30428) removed from file
+[11:22:10][ExternalProgramRunner][INFO] (default) External application ends with exit code 0
+[11:22:11][TestSuiteKw][INFO] Test suite 'Test příkazu pro ukončení' - Test case 'Test ukončení' passed
+[11:22:11][MessageBuffer][INFO] Message buffer cleared
+[11:22:12][MessageBuffer][INFO] Message buffer cleared
+[11:22:12][MessageBuffer][INFO] Message buffer cleared
+[11:22:12][TelnetServer][INFO] (tel-server-1) Telnet server [tel-server-1] terminated
+[11:22:12][NATTCore][INFO] Test executing finished
+[11:22:12][NATTCore][INFO] Start generating test report
+[11:22:12][TelnetServer][INFO] (tel-server-1) Server socket closed
+[11:22:12][TestReportGenerator][INFO] Report saved to file
+[11:22:12][NATTCore][INFO] All test cases passed.
+[11:22:12][NATTCore][INFO] Final score: 4,000000
+[11:22:12][NATTCore][INFO] Testing done. Leaving status: PASSED
